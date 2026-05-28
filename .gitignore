@@ -1,0 +1,82 @@
+# ====================
+# Maven / Java Build
+# ====================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+*.ear
+*.log
+*.flattened-pom.xml
+
+# ====================
+# Node.js / Frontend
+# ====================
+node_modules/
+pnpm-lock.yaml
+dist/
+dist-ssr/
+/dist*
+pnpm-debug/
+
+# ====================
+# IDE
+# ====================
+.idea/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings
+.factorypath
+.springBeans
+.vscode/
+.history/
+
+# ====================
+# OS
+# ====================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ====================
+# Generated / Runtime
+# ====================
+*.generated.py
+auto-*.d.ts
+application-my.yaml
+rebel.xml
+
+# ====================
+# Build tooling
+# ====================
+.gradle/
+/build/
+!*/build/*.java
+!*/build/*.html
+!*/build/*.xml
+.gradle/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# ====================
+# Other
+# ====================
+*.xml.versionsBackup
+/yudao-ui-app/unpackage/
+/logs/
+.apt_generated
+
+# SQL demo data (contains cloud secrets)
+ruoyi-vue-pro/sql/
+*.sql
+
+# Temp scripts
+_gh*.ps1
+_test.ps1
